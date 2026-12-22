@@ -5,12 +5,13 @@
 I’m pursuing an MS in Management Information Systems at Texas A&M University’s Mays Business School. I bring more than two years of experience in cloud operations, feature validation, and analytics to product questions like where to allocate resources and how to help people troubleshoot equipment.
 
 ## Featured projects
+[View the project summary](https://myportfolio5266.wordpress.com/#projects)
 
 ### Uber Marketplace & Pricing Optimization
 
 **Where does rider demand outpace driver availability?** I analyzed more than 100,000 ride records to identify peak-hour gaps and investigate fare variability. I built a Tableau dashboard to track driver utilization and revenue per driver-hour, then used those findings to recommend how to allocate drivers.
 
-[View the project summary](https://myportfolio5266.wordpress.com/#projects)
+
 
 ### GigaVolt | AI for field service
 
